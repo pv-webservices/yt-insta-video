@@ -2,16 +2,18 @@
 
 Run these in PowerShell from `F:\Project\yt-insta-video`. Prompts are in single quotes so PowerShell does not expand `$imagegen` or other `$` text. Replace `<slug>` and `NN` before running. After handing off, record it in the part's `handoff.md`.
 
+> **Note (`codex-cli 0.174.0`):** `codex exec --full-auto` was removed; use `--approve-for-me` (which uses the `workspace-write` sandbox) and pipe the prompt via stdin (`-`) so non-interactive runners do not hang waiting for stdin EOF.
+
 ## Claude or Antigravity asks Codex for images
 
 ```powershell
-codex exec --full-auto 'Read AGENTS.md and brand\style.md. Open books\<slug>\parts\NN\shots.json. For every shot with type "image", use $imagegen to make one 1024x1536 image from its "prompt" field plus the Codex style line in brand\style.md. Save each as books\<slug>\parts\NN\images\<start>.png using the shot start time. No text, logos, book covers or real people. Then update handoff.md (For: Claude) and the STATUS.md row.'
+'Read AGENTS.md and brand\style.md. Open books\<slug>\parts\NN\shots.json. For every shot with type "image", use $imagegen to make one 1024x1536 image from its "prompt" field plus the Codex style line in brand\style.md. Save each as books\<slug>\parts\NN\images\<start>.png using the shot start time. No text, logos, book covers or real people. Then update handoff.md (For: Claude) and the STATUS.md row.' | codex exec --approve-for-me -
 ```
 
 ## Asking Codex for a script draft
 
 ```powershell
-codex exec --full-auto 'Read AGENTS.md, brand\voice.md, brand\lessons.md and .agents\skills\short-script-writer\SKILL.md. Write books\<slug>\parts\NN\script.md for the part in books\<slug>\series-plan.md, from the ideas in books\<slug>\source\transcript.txt in our own words. Follow the Script spec. Leave status: draft. Then update handoff.md (For: Claude) and the STATUS.md row.'
+'Read AGENTS.md, brand\voice.md, brand\lessons.md and .agents\skills\short-script-writer\SKILL.md. Write books\<slug>\parts\NN\script.md for the part in books\<slug>\series-plan.md, from the ideas in books\<slug>\source\transcript.txt in our own words. Follow the Script spec. Leave status: draft. Then update handoff.md (For: Claude) and the STATUS.md row.' | codex exec --approve-for-me -
 ```
 
 ## Codex or Antigravity asks Claude for a review
