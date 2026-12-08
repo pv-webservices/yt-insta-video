@@ -1,0 +1,29 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.0,
+    "type": "text",
+    "visual": "Kinetic hook text slams in over a dark warm background",
+    "prompt": "",
+    "caption": "One tiny habit",
+    "sfx": "whoosh"
+  },
+  {
+    "start": 3.0,
+    "end": 6.5,
+    "type": "image",
+    "visual": "Slow push-in on a lone figure at a desk at dawn",
+    "prompt": "A person at a wooden desk at dawn, one notebook open, steam rising from a mug. Cinematic editorial illustration, warm light, rich texture, vertical 2:3 composition, no text, no logos.",
+    "caption": "changes everything",
+    "sfx": ""
+  },
+  {
+    "start": 6.5,
+    "end": 9.5,
+    "type": "card",
+    "visual": "Quote card with accent-colour rule and author name",
+    "prompt": "",
+    "caption": "",
+    "sfx": "soft-pop"
+  }
+]

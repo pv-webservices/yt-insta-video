@@ -1,0 +1,13 @@
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+books/*/source/
+books/*/parts/*/images/
+books/*/parts/*/video/node_modules/
+node_modules/
+.DS_Store
+Thumbs.db
+# Junction to .agents/skills (recreate after cloning, see README)
+.claude/skills
